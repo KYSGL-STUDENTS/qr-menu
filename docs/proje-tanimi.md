@@ -96,6 +96,50 @@ Asagidaki taslak cizim, restoran sahibinin urunleri yonettigi ekrani gosterir. E
 
 ## 4. Tutulacak veriler
 _Yazan: İkbal (Issue #13)_
+#### 1-Veritabanı nedir? bir Excel tablosuyla benzerliği ve farkı ne?
+Veritabanı= Verilerin düzenli bir şekilde saklanması, güvenliliğin sağlanması için kullanılan yapıdır.
+-Benzerlik ve farklar:
+*Benzerlik;
+-Veritabanlarındaki tablolar da tıpkı Excel gibi kayıtları satırlarda, özellikleri sütunlarda tutar. 
+-Her ikisinde de belirli koşullara uyan kayıtları, sıralayabilir, toplulaştırma yapılabilir. 
+-Metin, sayı, tarih gibi kavramlar ortaktır.
+*Farklar;
+-Excel'de özgürlük vardır, veritabanında kurallar katıdır. 
+-Excel temelde tek bir dosyadır, veritabanı ise çok kullanıcı olarak tasarlanır.
+-Excel tüm veriyi bilgisayarın belleğine yükleyerek çalışır, veritabanı veriyi diskte saklar.
+-Excel'de dosya paylaşıldığında her şey görünür, veritabanında yetkilendirme vardır.
+
+#### 2-Sistemde hangi şeyler var?
+-Sistemde 4 temel tablo olacaktır:
+1-Restoran: Restoranın temel bilgileri.
+2-Kategori: Ürünlerin gruplandırıldığı bölümler.
+3-Ürün: Restoranda listelenen yiyecek ve içecekler.
+4-QR Kod: Restorana ait menü bağlantısını tanımlayan bilgiler.
+
+#### 3-Bu şeyler birbirine nasıl bağlı?
+-Birbiriyle ilişkili çalışır.
+*örneğin:
+-Bir restoran birden fazla kategorisi olabilir.
+-Bir kategorinin birden fazla ürünü olabilir.
+-Her kategori bir restorana bağlıdır.
+-Her ürün bir restorana bağlıdır.
+-Bir restoranın birden fazla masası olabilir.
+*örnek: pizza ürünü, yemekler kategorisine; yemekler kategorisi restorana bağlıdır.
+
+#### 4-Sepet bilgisini saklamamız mı gerekiyor? Neden?
+-V1'de sipariş sistemi olmadığı için sepet bilgisini veritabanında saklamamız gerekmiyor, çünkü müşteriler yalnızca QR kodu okutarak menüyü görüntüleyecek ve ürünleri inceleyecek.
+
+#### 5-QR kodun içinde ne yazıyor? Bir QR kod okutulunca telefon bunu nasıl bir adrese çeviriyor?
+-QR kodun içerisinde internet bağlantısı (URL) bulunur.
+-Kullanıcı QR kodu okuttuğunda telefon, QR kodun içindeki bağlantıyı algılar ve kullanıcıyı açılabilir bir internet adresini gösterir, kullanıcı bağlantıya tıkladığında restoranın dijital menüsünü görür.
+
+#### 6- Her restoranın  QR'ı neden farklı olmalı?
+-Her restoranın kendine ait menüsü, bilgileri olduğu için QR kodlarının farklı olması gerekir. Çünkü:
+-Müşterinin QR'ı okuttuğunda doğru restoran menüsünü açabilmesini sağlamak.
+-Restoranların birbirlerinin menülerini görmesini engellemek.
+
+### Wireframe: Tutulacak Veriler
+![Tutulacak veriler wireframe](gorseller\tutulacak-veriler-wireframe.jpeg) 
 
 ## 5. v1'de olmayacaklar
 - Sipariş verme (sepet sadece toplam fiyatı gösterir, sipariş gönderilmez)
