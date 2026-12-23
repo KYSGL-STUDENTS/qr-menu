@@ -139,7 +139,7 @@ Veritabanı= Verilerin düzenli bir şekilde saklanması, güvenliliğin sağlan
 -Restoranların birbirlerinin menülerini görmesini engellemek.
 
 ### Wireframe: Tutulacak Veriler
-![Tutulacak veriler wireframe](gorseller\tutulacak-veriler-wireframe.jpeg) 
+![Tutulacak veriler wireframe](gorseller/tutulacak-veriler-wireframe.jpeg) 
 
 ## 5. v1'de olmayacaklar
 - Sipariş verme (sepet sadece toplam fiyatı gösterir, sipariş gönderilmez)
