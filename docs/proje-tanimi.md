@@ -38,13 +38,13 @@ Evet, sepet aynı şekilde kalmalıdır. Müşteri sayfayı kapatıp tekrar açt
 - Ana menü ekranında restoranın kategorilerini görür.
 - ilgilendiği kategoriye çıklar.
 - Kategori içerisindeki ürünleri inceler.
-- Ürüne tıklayarak ürün detaylarını,açıklamasını,fiyatını görür.
+- Ürüne tıklayarak ürün detaylarını,açıklamasını,fiyatını görür.g
 - İstediği ürünü sepete ekler.
 - Başka ürün ekleek isterse menüye dönerek alışverişe devam eder.
 - Sepeti açarak eklediği ürünleri, adetlerini kontrol eder.
 - Ürün ekleyip çıkarabilir veya ürün adetini değiştirebilir.
 - Sepette ödemesi gereken toplam tutarı görür.
-! [Musteri Ekranları wireframe](gorseller/musteri-ekranı-wireframe.jpg)
+! [Musteri Ekranları wireframe](görseller/musteri-ekranı-wireframe.jpg)
 
 ## 3. Restoran tarafı: yönetim paneli ekranları ve kullanım akışı
 _Yazan: Miraç (Issue #12)_
