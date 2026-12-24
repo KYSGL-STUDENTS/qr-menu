@@ -44,7 +44,7 @@ Evet, sepet aynı şekilde kalmalıdır. Müşteri sayfayı kapatıp tekrar açt
 - Sepeti açarak eklediği ürünleri, adetlerini kontrol eder.
 - Ürün ekleyip çıkarabilir veya ürün adetini değiştirebilir.
 - Sepette ödemesi gereken toplam tutarı görür.
-![Musteri Ekranları wireframe](görseller/musteri-ekranı-wireframe.jpg)
+![wireframe](görseller/musteri-ekranı-wireframe.jpg)
 
 ## 3. Restoran tarafı: yönetim paneli ekranları ve kullanım akışı
 _Yazan: Miraç (Issue #12)_
